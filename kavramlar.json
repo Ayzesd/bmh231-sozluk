@@ -1,0 +1,122 @@
+[
+  {
+    "id": 1,
+    "terim": "HTTP",
+    "ingilizce": "Hypertext Transfer Protocol",
+    "hafta": 3,
+    "tanim": "Tarayıcı ile sunucu arasındaki veri iletişimini sağlayan temel protokoldür.",
+    "ornek": "Adres çubuğuna bir site yazıldığında tarayıcının sunucudan sayfayı istemesi."
+  },
+  {
+    "id": 2,
+    "terim": "Durum Kodu",
+    "ingilizce": "HTTP Status Code",
+    "hafta": 3,
+    "tanim": "Sunucunun gelen isteğe verdiği yanıtın sonucunu belirten üç haneli sayısal koddur.",
+    "ornek": "Sayfa sorunsuz yüklendiğinde 200, bulunamadığında 404 kodunun dönmesi."
+  },
+  {
+    "id": 3,
+    "terim": "DNS",
+    "ingilizce": "Domain Name System",
+    "hafta": 3,
+    "tanim": "Alan adlarını bilgisayarların anlayabileceği IP adreslerine çeviren sistemdir.",
+    "ornek": "bozok.edu.tr adresinin arka planda sunucu IP adresine dönüştürülmesi."
+  },
+  {
+    "id": 4,
+    "terim": "Git",
+    "ingilizce": "Git",
+    "hafta": 4,
+    "tanim": "Kodlardaki değişiklikleri takip etmeyi ve eski sürümlere dönebilmeyi sağlayan sürüm kontrol sistemidir.",
+    "ornek": "Hatalı bir kod yazıldığında projenin bir önceki çalışan haline geri dönmek."
+  },
+  {
+    "id": 5,
+    "terim": "Commit",
+    "ingilizce": "Commit",
+    "hafta": 4,
+    "tanim": "Dosyalarda yapılan değişikliklerin açıklama mesajıyla birlikte yerel depoya kaydedilmesi işlemidir.",
+    "ornek": "JSON dosyasını oluşturduktan sonra yapılan değişiklikleri depoya işlemek."
+  },
+  {
+    "id": 6,
+    "terim": "Semantik HTML",
+    "ingilizce": "Semantic HTML",
+    "hafta": 5,
+    "tanim": "Sayfa bölümlerinin amacını tarayıcıya ve arama motorlarına bildiren anlamlı etiketlerin kullanılmasıdır.",
+    "ornek": "Üst menü için nav, ana içerik alanı için main etiketini kullanmak."
+  },
+  {
+    "id": 7,
+    "terim": "Box Model",
+    "ingilizce": "CSS Box Model",
+    "hafta": 5,
+    "tanim": "HTML öğelerinin içerik, iç boşluk, kenarlık ve dış boşluk katmanlarından oluşan kutu yapısıdır.",
+    "ornek": "Bir kutunun yazıya olan iç mesafesini padding ile ayarlamak."
+  },
+  {
+    "id": 8,
+    "terim": "Flexbox",
+    "ingilizce": "Flexible Box Layout",
+    "hafta": 5,
+    "tanim": "Öğeleri tek eksen boyunca kolayca hizalamayı ve aralarındaki boşlukları düzenlemeyi sağlayan CSS modelidir.",
+    "ornek": "Menüdeki başlıkları yan yana ve eşit aralıklarla dizmek."
+  },
+  {
+    "id": 9,
+    "terim": "DOM",
+    "ingilizce": "Document Object Model",
+    "hafta": 6,
+    "tanim": "Tarayıcının HTML belgesini JavaScript ile erişip değiştirebileceği bir ağaç yapısına dönüştürmüş halidir.",
+    "ornek": "Bir butona tıklandığında sayfadaki bir başlığın metnini değiştirmek."
+  },
+  {
+    "id": 10,
+    "terim": "Event Listener",
+    "ingilizce": "Event Listener",
+    "hafta": 6,
+    "tanim": "Kullanıcının tıklama veya tuşa basma gibi etkileşimlerini dinleyip ilgili kodu çalıştıran yapıdır.",
+    "ornek": "Arama kutusuna yazı yazıldıkça sonuçların anlık filtrelenmesi."
+  },
+  {
+    "id": 11,
+    "terim": "JSON",
+    "ingilizce": "JavaScript Object Notation",
+    "hafta": 7,
+    "tanim": "Verileri anahtar-değer çiftleri halinde saklayan hafif ve okunabilir veri değişim formatıdır.",
+    "ornek": "Sözlük terimlerini ve açıklamalarını düzenli bir metin dosyasında tutmak."
+  },
+  {
+    "id": 12,
+    "terim": "Fetch API",
+    "ingilizce": "Fetch API",
+    "hafta": 7,
+    "tanim": "Sayfayı yenilemeden sunucudan veya bir dosyadan arka planda veri çekmeyi sağlayan JavaScript arayüzüdür.",
+    "ornek": "Sayfa açıldığında kavramlar.json dosyasındaki verileri okuyup ekrana basmak."
+  },
+  {
+    "id": 13,
+    "terim": "Asenkron Programlama",
+    "ingilizce": "Asynchronous Programming",
+    "hafta": 7,
+    "tanim": "Uzun süren işlemlerin yanıtını beklerken tarayıcının donmadan diğer kodları çalıştırmaya devam etmesidir.",
+    "ornek": "Sunucudan veri inerken kullanıcının sayfada gezinmeye devam edebilmesi."
+  },
+  {
+    "id": 14,
+    "terim": "Bileşen",
+    "ingilizce": "Component",
+    "hafta": 9,
+    "tanim": "Arayüzü oluşturan ve projenin farklı yerlerinde tekrar kullanılabilen bağımsız kod parçalarıdır.",
+    "ornek": "Kavram kartı tasarımını bir kez oluşturup tüm terimler için kullanmak."
+  },
+  {
+    "id": 15,
+    "terim": "State",
+    "ingilizce": "State",
+    "hafta": 9,
+    "tanim": "Bir bileşenin o anki verisini tutan ve değiştiğinde arayüzün otomatik güncellenmesini sağlayan yapıdır.",
+    "ornek": "Hafta filtresi seçildiğinde ekrandaki kart listesinin anında güncellenmesi."
+  }
+]
