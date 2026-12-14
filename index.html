@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="BMH231 Web Programlama dersi kavram sözlüğü">
+  <title>BMH231 Kavram Sözlüğü – Bedirhan ÇİFTÇİ</title>
+  <link rel="stylesheet" href="stil.css">
+</head>
+<body>
+  <header class="ust-baslik">
+    <div class="ust-baslik__icerik">
+      <p class="ders-etiketi">BMH231 • Web Programlama</p>
+      <h1>BMH231 Kavram Sözlüğü</h1>
+      <p class="aciklama">Web programlama kavramlarını haftalara göre inceleyin.</p>
+      <p class="ogrenci"><strong>Hazırlayan:</strong> Bedirhan ÇİFTÇİ</p>
+    </div>
+  </header>
+
+  <div class="araçlar" role="search">
+    <div class="arama-grubu">
+      <label for="arama">Kavram ara</label>
+      <input id="arama" type="search" name="arama" placeholder="Terim veya İngilizce ad">
+    </div>
+    <nav class="haftalar" aria-label="Hafta filtreleri">
+      <button type="button" class="hafta-butonu hafta-butonu--aktif">Tümü</button>
+      <button type="button" class="hafta-butonu">Hafta 3</button>
+      <button type="button" class="hafta-butonu">Hafta 4</button>
+      <button type="button" class="hafta-butonu">Hafta 5</button>
+      <button type="button" class="hafta-butonu">Hafta 6</button>
+      <button type="button" class="hafta-butonu">Hafta 7</button>
+      <button type="button" class="hafta-butonu">Hafta 8</button>
+      <button type="button" class="hafta-butonu">Hafta 9</button>
+      <button type="button" class="hafta-butonu">Hafta 10</button>
+      <button type="button" class="hafta-butonu">Hafta 11</button>
+    </nav>
+  </div>
+
+  <main>
+    <section class="kart-listesi" aria-labelledby="kart-baslik">
+      <h2 id="kart-baslik" class="gorunmez-baslik">Seçilen kavramlar</h2>
+
+      <article class="kart">
+        <h2>DNS <span class="ingilizce">Domain Name System</span></h2>
+        <p class="etiket">Hafta 3</p>
+        <p>Alan adlarını sunucuların IP adreslerine eşleyen dağınık bir adlandırma sistemidir.</p>
+        <p class="ornek"><strong>Örnek:</strong> Tarayıcıya <code>bozok.edu.tr</code> yazıldığında DNS bu alanın IP adresini bulur.</p>
+      </article>
+
+      <article class="kart">
+        <h2>HTTP <span class="ingilizce">Hypertext Transfer Protocol</span></h2>
+        <p class="etiket">Hafta 3</p>
+        <p>İstemci ile sunucu arasında web kaynaklarının aktarılmasını sağlayan uygulama katmanı iletişim protokolüdür.</p>
+        <p class="ornek"><strong>Örnek:</strong> Tarayıcı bir sayfa istediğinde sunucuya HTTP isteği gönderir.</p>
+      </article>
+
+      <article class="kart">
+        <h2>Git <span class="ingilizce">Version Control System</span></h2>
+        <p class="etiket">Hafta 4</p>
+        <p>Dosyalardaki değişiklikleri zaman içinde kaydeden ve sürümler arasında geçiş yapılmasını sağlayan dağıtık sürüm kontrol sistemidir.</p>
+        <p class="ornek"><strong>Örnek:</strong> Bir özellik geliştirilirken ayrı bir dalda commit'ler oluşturulabilir.</p>
+      </article>
+
+      <article class="kart">
+        <h2>GitHub Pages <span class="ingilizce">Static Site Hosting</span></h2>
+        <p class="etiket">Hafta 4</p>
+        <p>Bir GitHub deposundaki HTML, CSS ve istemci tarafı JavaScript dosyalarını herkese açık web sitesi olarak yayınlar.</p>
+        <p class="ornek"><strong>Örnek:</strong> main dalının kök klasörü bir proje sitesi olarak yayımlanabilir.</p>
+      </article>
+
+      <article class="kart">
+        <h2>Semantik HTML <span class="ingilizce">Semantic HTML</span></h2>
+        <p class="etiket">Hafta 5</p>
+        <p>Sayfadaki içeriğin yalnızca görünüşünü değil, anlamını da betimleyen anlamlı HTML öğeleridir.</p>
+        <p class="ornek"><strong>Örnek:</strong> İçindekiler için <code>nav</code>, bağımsız içerik için <code>article</code> kullanılabilir.</p>
+      </article>
+
+      <article class="kart">
+        <h2>CSS Grid <span class="ingilizce">CSS Grid Layout</span></h2>
+        <p class="etiket">Hafta 5</p>
+        <p>Web sayfasındaki satır ve sütunları iki boyutlu olarak düzenlemeye yarayan CSS düzen sistemidir.</p>
+        <p class="ornek"><strong>Örnek:</strong> <code>repeat(auto-fit, minmax(250px, 1fr))</code> kartları ekrana göre yerleştirir.</p>
+      </article>
+
+      <article class="kart">
+        <h2>JSON <span class="ingilizce">JavaScript Object Notation</span></h2>
+        <p class="etiket">Hafta 7</p>
+        <p>Dil bağımsız, anahtar-değer ve dizi yapılarıyla veri taşıyan açık metin biçimidir.</p>
+        <p class="ornek"><strong>Örnek:</strong> Kavram adı ve tanımı bir JSON nesnesinde birlikte tutulabilir.</p>
+      </article>
+
+      <article class="kart">
+        <h2>Statik Render <span class="ingilizce">Static Rendering</span></h2>
+        <p class="etiket">Hafta 10</p>
+        <p>Sayfanın içeriğinin derleme aşamasında önceden oluşturulup sunulmasıdır.</p>
+        <p class="ornek"><strong>Örnek:</strong> Az değişen tanıtım sayfası yayınlanmadan HTML olarak oluşturulabilir.</p>
+      </article>
+
+      <article class="kart">
+        <h2>REST API <span class="ingilizce">Representational State Transfer API</span></h2>
+        <p class="etiket">Hafta 11</p>
+        <p>Kaynaklara HTTP yöntemleri ve adresler üzerinden erişen, genellikle JSON veri kullanan API mimarisidir.</p>
+        <p class="ornek"><strong>Örnek:</strong> Kavramlar için <code>GET /api/kavramlar</code> isteği kullanılabilir.</p>
+      </article>
+    </section>
+  </main>
+
+  <footer>
+    <p>BMH231 • Web Programlama</p>
+    <p>Öğrenci No: 16008125079 • 2026</p>
+  </footer>
+</body>
+</html>
