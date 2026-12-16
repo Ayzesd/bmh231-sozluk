@@ -10,3 +10,7 @@ Bu depo, BMH231 Web Programlama Ödev 4 için semantik HTML, duyarlı CSS ve kav
 - `index.html`: Sayfa iskeleti ve elle yazılmış kartlar
 - `stil.css`: Flexbox, Grid ve duyarlı tasarım stilleri
 - `kavramlar.json`: En az 25 kavramlık JSON veri dosyası
+
+## Yayınlama
+
+Ana daldaki dosyalar GitHub Pages üzerinden yayınlanır.
