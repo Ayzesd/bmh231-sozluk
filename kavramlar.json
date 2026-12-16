@@ -1,0 +1,210 @@
+[
+  {
+    "id": 1,
+    "terim": "DNS",
+    "ingilizce": "Domain Name System",
+    "hafta": 3,
+    "tanim": "Alan adlarını sunucuların IP adreslerine çeviren dağınık adlandırma sistemidir.",
+    "ornek": "Tarayıcıya yozgat.edu.tr yazıldığında DNS bu alan adının IP adresini bulur."
+  },
+  {
+    "id": 2,
+    "terim": "HTTP",
+    "ingilizce": "Hypertext Transfer Protocol",
+    "hafta": 3,
+    "tanim": "İstemci ile sunucu arasında web kaynaklarının aktarılmasını sağlayan uygulama katmanı protokolüdür.",
+    "ornek": "Bir tarayıcı sayfa talep ettiğinde sunucuya HTTP isteği gönderir."
+  },
+  {
+    "id": 3,
+    "terim": "HTTPS",
+    "ingilizce": "Hypertext Transfer Protocol Secure",
+    "hafta": 3,
+    "tanim": "HTTP trafiğini TLS şifrelemesiyle koruyan güvenli web iletişim protokolüdür.",
+    "ornek": "Giriş sayfalarında kullanıcı bilgileri HTTPS üzerinden şifreli taşınır."
+  },
+  {
+    "id": 4,
+    "terim": "Git",
+    "ingilizce": "Distributed Version Control System",
+    "hafta": 4,
+    "tanim": "Dosyaların değişiklik geçmişini kaydeden ve sürümler arasında geçiş yapılmasını sağlayan dağıtık sürüm kontrol sistemidir.",
+    "ornek": "Bir hata düzeltilirken değişiklikler commit olarak kaydedilebilir."
+  },
+  {
+    "id": 5,
+    "terim": "Dal",
+    "ingilizce": "Branch",
+    "hafta": 4,
+    "tanim": "Ana geliştirme geçmişinden bağımsız olarak çalışan, ayrı bir değişiklik çizgisi oluşturan Git kavramıdır.",
+    "ornek": "Yeni bir özellik geliştirmek için feature/arama dalı açılabilir."
+  },
+  {
+    "id": 6,
+    "terim": "GitHub Pages",
+    "ingilizce": "GitHub Pages",
+    "hafta": 4,
+    "tanim": "GitHub deposundaki statik web dosyalarını çevrimiçi olarak yayınlayan barındırma hizmetidir.",
+    "ornek": "index.html dosyası main dalının kökünde yayınlanabilir."
+  },
+  {
+    "id": 7,
+    "terim": "Semantik HTML",
+    "ingilizce": "Semantic HTML",
+    "hafta": 5,
+    "tanim": "Sayfa öğelerinin içeriğin anlamını ve yapısını açıkça betimlemesini sağlayan HTML kullanımıdır.",
+    "ornek": "Bağımsız bir kavram kartı article öğesiyle işaretlenir."
+  },
+  {
+    "id": 8,
+    "terim": "Flexbox",
+    "ingilizce": "CSS Flexible Box Layout",
+    "hafta": 5,
+    "tanim": "Öğeleri tek boyutta esnek ve hizalı şekilde düzenlemeye sağlayan CSS düzen modelidir.",
+    "ornek": "Araç çubuğundaki arama kutusu ve düğmeler Flexbox ile yan yana dizilir."
+  },
+  {
+    "id": 9,
+    "terim": "CSS Grid",
+    "ingilizce": "CSS Grid Layout",
+    "hafta": 5,
+    "tanim": "Sayfa öğelerini satır ve sütunlardan oluşan iki boyutlu bir sistemde düzenleyen CSS yapısıdır.",
+    "ornek": "Kart listesi repeat ve minmax fonksiyonlarıyla çok sütunlu yapılabilir."
+  },
+  {
+    "id": 10,
+    "terim": "Duyarlı Tasarım",
+    "ingilizce": "Responsive Web Design",
+    "hafta": 5,
+    "tanim": "Sayfanın masaüstü, tablet ve telefon gibi farklı ekran genişliklerine uyum sağlamasıdır.",
+    "ornek": "375 pikselde kart listesi tek sütuna geçebilir."
+  },
+  {
+    "id": 11,
+    "terim": "Bağlantılı Stil",
+    "ingilizce": "External Stylesheet",
+    "hafta": 5,
+    "tanim": "HTML'den ayrı tutulmuş CSS dosyasının link öğesiyle belgeye bağlanmasıdır.",
+    "ornek": "Tüm sayfalarda stil.css dosyası yeniden kullanılabilir."
+  },
+  {
+    "id": 12,
+    "terim": "Programlama Temelleri",
+    "ingilizce": "Programming Fundamentals",
+    "hafta": 6,
+    "tanim": "Değişken, veri tipi, koşul, döngü ve fonksiyon gibi yazılımın temel yapı taşlarını kapsar.",
+    "ornek": "Bir arama sonucu için if ile bulunup bulunmadığı kontrol edilir."
+  },
+  {
+    "id": 13,
+    "terim": "Dizi",
+    "ingilizce": "Array",
+    "hafta": 6,
+    "tanim": "Birden fazla değeri sıralı ve indeksli olarak aynı değişken içinde tutan veri yapısıdır.",
+    "ornek": "Kavramlar array içinde nesneler olarak tutulabilir."
+  },
+  {
+    "id": 14,
+    "terim": "Nesne",
+    "ingilizce": "Object",
+    "hafta": 6,
+    "tanim": "Bir varlığı temsil eden ilişkili anahtar-değer çiftlerinden oluşan veri yapısıdır.",
+    "ornek": "Bir kavram nesnesi terim, tanim ve hafta alanlarına sahip olabilir."
+  },
+  {
+    "id": 15,
+    "terim": "JSON",
+    "ingilizce": "JavaScript Object Notation",
+    "hafta": 7,
+    "tanim": "JavaScript'e benzer, dil bağımsız bir veri değişim biçimidir.",
+    "ornek": "Kavramlar.json dosyası web uygulamasına JSON nesneleri sağlayabilir."
+  },
+  {
+    "id": 16,
+    "terim": "Geçerli JSON",
+    "ingilizce": "Valid JSON",
+    "hafta": 7,
+    "tanim": "Çift tırnak, virgül kuralları ve doğru veri tipleriyle JSON biçim şartlarını sağlayan veridir.",
+    "ornek": "Anahtarlar çift tırnak içinde yazılmalıdır."
+  },
+  {
+    "id": 17,
+    "terim": "Fetch API",
+    "ingilizce": "Fetch API",
+    "hafta": 7,
+    "tanim": "Tarayıcıdan ağ isteği yapmak ve sunucu yanıtını işlemek için kullanılan API'dir.",
+    "ornek": "fetch('kavramlar.json') ile JSON dosyası yüklenebilir."
+  },
+  {
+    "id": 18,
+    "terim": "Tarayıcı DOM'u",
+    "ingilizce": "Document Object Model",
+    "hafta": 8,
+    "tanim": "Bir HTML belgesinin programlama aracılığıyla okunabilen ve değiştirilebilen nesne temsilidir.",
+    "ornek": "JavaScript section içindeki kartları dinamik olarak ekleyebilir."
+  },
+  {
+    "id": 19,
+    "terim": "Olay Dinleyici",
+    "ingilizce": "Event Listener",
+    "hafta": 8,
+    "tanim": "Kullanıcı etkileşimi veya tarayıcı olayı gerçekleştiğinde çalışacak işlevi kaydeder.",
+    "ornek": "Arama kutusuna yazıldığında input olayı dinlenebilir."
+  },
+  {
+    "id": 20,
+    "terim": "Asenkron Programlama",
+    "ingilizce": "Asynchronous Programming",
+    "hafta": 9,
+    "tanim": "Ağ veya dosya işlemi tamamlanırken uygulamanın beklemeden diğer görevleri sürdürebilmesidir.",
+    "ornek": "Fetch isteği için async ve await kullanılabilir."
+  },
+  {
+    "id": 21,
+    "terim": "Promise",
+    "ingilizce": "Promise",
+    "hafta": 9,
+    "tanim": "Gelecekte tamamlanacak bir asenkron işlemin sonucunu veya hatasını temsil eden nesnedir.",
+    "ornek": "fetch fonksiyonu Promise döndürür."
+  },
+  {
+    "id": 22,
+    "terim": "Statik Render",
+    "ingilizce": "Static Rendering",
+    "hafta": 10,
+    "tanim": "Sayfa içeriğinin derleme veya dağıtım sırasında önceden HTML olarak oluşturulmasıdır.",
+    "ornek": "Bu ödevin elle yazılmış kartları statik render edilmiş görünüm sunar."
+  },
+  {
+    "id": 23,
+    "terim": "İstemci Taraflı Render",
+    "ingilizce": "Client-Side Rendering",
+    "hafta": 10,
+    "tanim": "Sayfa içeriğinin tarayıcıdaki JavaScript tarafından oluşturulduğu render stratejisidir.",
+    "ornek": "Finalde kartlar JSON'dan JavaScript ile üretildiğinde istemci taraflı render uygulanır."
+  },
+  {
+    "id": 24,
+    "terim": "REST API",
+    "ingilizce": "Representational State Transfer API",
+    "hafta": 11,
+    "tanim": "Kaynaklara HTTP yöntemleri ve anlamlı adresler üzerinden erişen uygulama arayüzü mimarisidir.",
+    "ornek": "GET /api/kavramlar isteği kavram listesini döndürebilir."
+  },
+  {
+    "id": 25,
+    "terim": "Sunucu",
+    "ingilizce": "Backend Server",
+    "hafta": 11,
+    "tanim": "İstemci isteklerini alan, işleyen, veritabanıyla iletişim kuran ve yanıt üreten yazılım bileşenidir.",
+    "ornek": "Kavram ekleme isteğini alan sunucu veriyi doğrulayıp kaydedebilir."
+  },
+  {
+    "id": 26,
+    "terim": "Veritabanı",
+    "ingilizce": "Database",
+    "hafta": 11,
+    "tanim": "Uygulama verilerinin düzenli, kalıcı ve güvenli biçimde saklanmasını sağlayan sistemdir.",
+    "ornek": "Kavramlar veritabanındaki ayrı bir tabloda tutulabilir."
+  }
+]
