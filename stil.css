@@ -1,10 +1,11 @@
 :root {
-  --lacivert: #183153;
-  --mavi: #3267a8;
-  --acik-mavi: #eaf2fb;
-  --beige: #f7f8fa;
-  --yazi: #1f2937;
-  --kenar: #dbe3ec;
+  --lacivert: #1B211A;
+  --mavi: #628141;
+  --acik-mavi: #EBD5AB;
+  --yesil-acik: #8BAE66;
+  --beige: #f7f3e8;
+  --yazi: #1B211A;
+  --kenar: #8BAE66;
 }
 
 * {
@@ -87,6 +88,12 @@ body {
   background: #fff;
 }
 
+.arama-grubu input:focus,
+.hafta-butonu:focus {
+  outline: 3px solid #EBD5AB;
+  outline-offset: 2px;
+}
+
 .haftalar {
   display: flex;
   flex-wrap: wrap;
@@ -96,11 +103,11 @@ body {
 
 .hafta-butonu {
   min-height: 42px;
-  border: 1px solid #bcc9d7;
+  border: 1px solid #628141;
   border-radius: 999px;
   padding: 7px 13px;
   background: #fff;
-  color: var(--lacivert);
+  color: #1B211A;
   cursor: pointer;
   font: inherit;
   font-size: 0.9rem;
@@ -138,10 +145,10 @@ main {
 }
 
 .kart {
-  min-height: 230px;
-  padding: 22px;
+  min-height: 190px;
+  padding: 18px 20px;
   border: 1px solid var(--kenar);
-  border-radius: 12px;
+  border-radius: 8px;
   background: #fff;
   box-shadow: 0 5px 18px rgba(24, 49, 83, 0.08);
   font-size: 1rem;
