@@ -4,7 +4,6 @@ Bu depo, BMH231 Web Programlama Ödev 4 için semantik HTML, duyarlı CSS ve kav
 
 - Öğrenci: Bedirhan ÇİFTÇİ
 - Öğrenci No: 16008125079
-- Canlı site: https://ayzesd.github.io/bmh231-sozluk/
 
 ## Dosyalar
 
